@@ -1,0 +1,22 @@
+name: Verify DOT data against capstone results
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/verify-dot-data.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out research dataset and code
+        uses: actions/checkout@v4
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify source checksum, coverage and annual segment totals
+        run: python src/verify_data.py
