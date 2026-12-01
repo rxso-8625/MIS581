@@ -1,5 +1,6 @@
 # Source data downloaded separately from DOT
-data/raw/
+data/raw/*.csv
+data/raw/*.csv.bak
 International_Report_Departures*.csv
 *.dat
 *.dat.txt
