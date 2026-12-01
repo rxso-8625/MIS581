@@ -1,6 +1,6 @@
 # MIS581: U.S. International Flight Segments and Airport Concentration
 
-This repository contains the code and reproducibility materials for an MIS581 Capstone Project examining U.S. airport concentration during 1990–2019, with pandemic-era comparisons in 2020–2021.
+This repository contains the code and reproducibility materials for an MIS581 Capstone Project examining U.S. airport concentration during 1990-2019, with pandemic-era comparisons in 2020-2021.
 
 ## Important measurement note
 
@@ -21,5 +21,3 @@ Python is used for cleaning, airport-year aggregation, descriptive statistics, O
 The repository includes `src/`, `sql/`, `tests/`, `data/processed/`, `figures/`, and `docs/`. The original large DOT CSV is intentionally excluded. See `docs/methods_and_limitations.md` and `data/README.md` for details.
 
 Run the code with `python -m pip install -r requirements.txt`, then `python src/analyze.py --source data/raw/International_Report_Departures.csv --output outputs`.
-
-This is an educational research project; historical reporting rules changed in October 2002, and the data cannot determine route profitability, passenger demand or airline market power.
