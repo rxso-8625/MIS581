@@ -1,0 +1,14 @@
+# Source data downloaded separately from DOT
+data/raw/
+International_Report_Departures*.csv
+*.dat
+*.dat.txt
+
+# Python and generated output
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+outputs/
+.DS_Store
+.ipynb_checkpoints/
